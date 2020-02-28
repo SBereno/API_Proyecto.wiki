@@ -18,4 +18,6 @@ La API estará hosteada por Heroku. Actualmente, la URL del proyecto es: https:/
 ### Servicios Activos
 | TIPO DE SERVICIO | URL |
 | --- | --- |
-| POST | https://agile-bastion-74855.herokuapp.com/users/login| 
+| POST | https://agile-bastion-74855.herokuapp.com/users/login | 
+| POST | https://agile-bastion-74855.herokuapp.com/users/signup |
+| POST | https://agile-bastion-74855.herokuapp.com/users/delete (token requerido) |
