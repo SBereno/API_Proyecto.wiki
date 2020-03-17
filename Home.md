@@ -8,7 +8,7 @@ La API ofrecerá los siguientes servicios:
 * Signup de nuevos usuarios.
 * Obtener lista de usuarios y sus juegos.
 * Control de roles de usuario.
-* Modificar campos de un usuario (nombre y contraseña).
+* Modificar campos de un usuario (nombre, contraseña y juegos).
 * Eliminar usuarios.
 * Protección de servicios mediante token JWT y rol.
 
