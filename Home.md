@@ -14,12 +14,14 @@ La API ofrecerá los siguientes servicios:
 
 ### Servidor
 La API estará hosteada por Heroku. Actualmente, la URL del proyecto es: https://game-tracker-api.herokuapp.com
+En estos momentos el servicio **NO** está activo.
 
-### Servicios Activos
+### Servicios
 | TIPO DE SERVICIO | URL |
 | --- | --- |
-| GET | https://game-tracker-api.herokuapp.com/users/login | 
+| POST | https://game-tracker-api.herokuapp.com/users/login | 
 | POST | https://game-tracker-api.herokuapp.com/users/signup |
 | DELETE| https://game-tracker-api.herokuapp.com/users/delete (token requerido) |
 | GET | https://game-tracker-api.herokuapp.com/users/myProfile |
 | GET | https://game-tracker-api.herokuapp.com/users/list (token requerido) |
+| PUT | https://game-tracker-api.herokuapp.com/users/update |
