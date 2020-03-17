@@ -13,7 +13,8 @@ La API ofrecerá los siguientes servicios:
 * Protección de servicios mediante token JWT y rol.
 
 ### Servidor
-La API estará hosteada por Heroku. Actualmente, la URL del proyecto es: https://game-tracker-api.herokuapp.com
+La API estará hosteada por Heroku. Actualmente, la URL del proyecto es: 
+https://game-tracker-api.herokuapp.com
 En estos momentos el servicio **NO** está activo.
 
 ### Servicios
